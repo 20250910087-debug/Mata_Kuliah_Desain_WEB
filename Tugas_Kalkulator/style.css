@@ -1,0 +1,98 @@
+/* Tampilan dasar halaman */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #3991df, #00c6a7);
+}
+
+/* Kotak kalkulator */
+.kalkulator {
+    width: 320px;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.kalkulator h1 {
+    margin: 0 0 14px;
+    font-size: 20px;
+    text-align: center;
+    color: #333333;
+}
+
+/* Layar kalkulator */
+.layar {
+    background: #263238;
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 16px;
+    text-align: right;
+    overflow: hidden;
+}
+
+#ekspresi {
+    min-height: 20px;
+    font-size: 14px;
+    color: #90a4ae;
+}
+
+#hasil {
+    font-size: 32px;
+    font-weight: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Tombol disusun 4 kolom */
+.tombol {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.btn {
+    padding: 16px 0;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #eceff1;
+    color: #263238;
+}
+
+.btn:hover {
+    filter: brightness(0.93);
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
+.btn.operator {
+    background: #ffb74d;
+}
+
+.btn.aksi {
+    background: #ef9a9a;
+}
+
+.btn.sama {
+    grid-row: span 2;          /* tombol = memanjang dua baris */
+    background: #3991df;
+    color: #ffffff;
+}
+
+.btn.nol {
+    grid-column: span 2;       /* tombol 0 melebar dua kolom */
+}
